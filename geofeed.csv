@@ -1,0 +1,11 @@
+# RFC 8805 IP Geolocation Feed with RFC 9092 Extensions,,,,,,
+# Organization: Celerity Telecom Inc,,,,,,
+# Contact: support@celeritytelecom.net,,,,,,
+# Generated: 2026-02-09,,,,,,
+# Columns: network,country,region,city,postal-code,latitude,longitude
+,,,,,,
+162.254.178.0/24,CA,CA-ON,Ignace,,49.4147,-91.6586
+162.254.177.0/24,CA,CA-ON,Fort Frances,,48.6096,-93.4004
+162.254.176.0/24,CA,CA-ON,Pickle Lake,,51.4689,-90.1987
+162.254.179.0/24,CA,CA-ON,Dryden,,49.7833,-92.8333
+104.128.178.0/23,CA,CA-MB,Winnipeg,,49.8951,-97.1384
